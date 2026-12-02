@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikesh Bhattarai | Portfolio</title>
+    <meta name="description" content="Nikesh Bhattarai – UI/UX designer and web developer from Kathmandu, Nepal. Portfolio, projects, resume and blog.">
+    <meta name="author" content="Nikesh Bhattarai">
+    <meta name="theme-color" content="#0f172a">
+    <meta property="og:title" content="Nikesh Bhattarai | Portfolio">
+    <meta property="og:description" content="UI/UX designer and web developer from Kathmandu, Nepal.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/hero.jpg">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%233b82f6'/%3E%3Ctext x='50' y='70' font-size='60' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'%3EN%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Apply saved theme before the page paints (prevents a dark/light flash) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'light' || (!t && window.matchMedia('(prefers-color-scheme: light)').matches)) {
+                    document.body.classList.add('light-mode');
+                }
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home" class="logo" id="homeLogo">Nikportfolio</a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="portfolio-link">Home</a></li>
+            <li><a href="#about" class="portfolio-link">About</a></li>
+            <li><a href="#skills" class="portfolio-link">Skills</a></li>
+            <li><a href="#resume" class="portfolio-link">Resume</a></li>
+            <li><a href="#services" class="portfolio-link">Services</a></li>
+            <li><a href="#projects" class="portfolio-link">Projects</a></li>
+            <li><a href="#blog" class="portfolio-link">Blog</a></li>
+            <li><a href="#contact" class="portfolio-link">Contact</a></li>
+        </ul>
+
+        <div class="auth-buttons">
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Portfolio Page -->
+    <main class="portfolio-page" id="portfolioPage">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-rocket"></i> build everything
+                </div>
+                <h1 class="hero-title">
+                    Unveiling My
+                    <span>Professional Odyssey:</span>
+                </h1>
+                <h2 class="hero-title">Nikesh Bhattarai Portfolio Highlights</h2>
+                <p class="hero-subtitle">
+                    A brief introduction about myself and my professional journey, showcasing the projects and
+                    experiences that have shaped my career.
+                </p>
+                <a href="#projects" class="btn btn-primary">
+                    Explore My Work <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <!-- TITLE -->
+                <div class="section-title">
+                    <h2>About Me</h2>
+                    <p>
+                        Creative professional with expertise in UI/UX design and web development. Passionate about
+                        creating digital experiences that are both beautiful and functional.
+                    </p>
+                </div>
+
+                <!-- CONTENT -->
+                <div class="about-content">
+                    <!-- IMAGE -->
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <div class="image-content">
+                                <img src="assets/images/me.jpg" class="profile-img" alt="Nikesh Bhattarai"
+                                    width="720" height="720" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TEXT -->
+                    <div class="about-text">
+                        <h3>UI/UX Designer & Web Developer</h3>
+                        <p class="subtitle">
+                            Crafting digital experiences that blend aesthetics with functionality
+                        </p>
+
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <i class="fas fa-birthday-cake"></i>
+                                <div><strong>Birthday:</strong> 15 Feb 2002</div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <div><strong>Age:</strong> <span id="age">24</span></div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div><strong>Degree:</strong> Bachelor's</div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <div><strong>Phone:</strong> <a href="tel:+9779825900900">9825900900</a></div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <div><strong>Email:</strong> <a href="mailto:nikeshbhattarai66@gmail.com">nikeshbhattarai66@gmail.com</a></div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div><strong>City:</strong> Kathmandu, Nepal</div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-user-check"></i>
+                                <div><strong>Freelance:</strong> Available</div>
+                            </div>
+                        </div>
+
+                        <p class="description">
+                            As a passionate designer and developer, I bridge the gap between aesthetics and
+                            functionality. With expertise in modern web technologies and design principles, I create
+                            digital experiences that not only look stunning but also deliver exceptional user
+                            experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <div class="container">
+                <!-- TITLE -->
+                <div class="section-title">
+                    <h2>Technical Skills</h2>
+                    <p>
+                        A comprehensive overview of my technical expertise across various domains of web development and
+                        design
+                    </p>
+                </div>
+
+                <!-- SKILLS GRID -->
+                <div class="skills-grid">
+                    <!-- LEFT COLUMN: Web -->
+                    <div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>HTML, CSS, Bootstrap, Tailwind</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>JavaScript</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>React JS</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>Node.js</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>Express JS</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>Vue JS</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="70%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN: Mobile, backend & design -->
+                    <div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>Flutter</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>Dart</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>MySQL, MongoDB</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>PHP, Laravel, Django</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>Java</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>Photoshop, Figma, Filmora, MS Office</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section class="resume-section" id="resume">
+            <div class="container">
+                <!-- TITLE -->
+                <div class="section-title">
+                    <h2>Resume</h2>
+                </div>
+
+                <div class="resume-intro">
+                    A detailed overview of my educational background and professional experience in web development and
+                    graphic design.
+                </div>
+
+                <a href="assets/resume/Nikesh_Bhattarai_Resume.pdf" class="download-btn" download="Nikesh_Bhattarai_Resume.pdf">Download Resume <i class="fas fa-download"></i></a>
+
+                <div class="resume-grid">
+                    <!-- LEFT COLUMN -->
+                    <div class="timeline-container">
+                        <h3 class="timeline-heading">Education</h3>
+
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h4>BACHELOR'S OF INFORMATION TECHNOLOGY</h4>
+                                <span class="timeline-date">2024 - Present</span>
+                                <span class="timeline-location">Padmashree College, Tinkune, Kathmandu</span>
+                                <p>
+                                    I'm a passionate BIT student at Padmashree International College, Kathmandu, honing
+                                    my skills in digital innovation. Currently, I'm developing projects to enhance my
+                                    expertise in Java (DSA), Web Development (React, Bootstrap), Mobile App Development
+                                    (Flutter), UI/UX Design (Figma), and Database Systems (MySQL, MongoDB).
+                                </p>
+                            </div>
+
+                            <div class="timeline-item">
+                                <h4>DIPLOMA IN COMPUTER APPLICATION</h4>
+                                <span class="timeline-date">2023 - 2024</span>
+                                <span class="timeline-location">Kantipur Technical Institute, Bagbazar, Kathmandu</span>
+                                <p>
+                                    Kantipur Technical Institute provided quality education and valuable opportunities
+                                    in Computer Applications. The supportive faculty, modern facilities, and practical
+                                    learning environment enhanced my skills and growth.
+                                </p>
+                            </div>
+
+                            <div class="timeline-item">
+                                <h4>SCIENCE</h4>
+                                <span class="timeline-date">2021 - 2023</span>
+                                <span class="timeline-location">Viswa Niketan College, Tripureshwor, Kathmandu</span>
+                                <p>
+                                    Viswa Niketan College provided a solid foundation in scientific principles and
+                                    analytical thinking. The curriculum emphasized practical experiments and research,
+                                    fostering curiosity and problem-solving skills.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN -->
+                    <div class="timeline-container">
+                        <h3 class="timeline-heading">Professional Experience</h3>
+
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h4>WEBSITE DEVELOPER</h4>
+                                <span class="timeline-date">2024 - Present</span>
+                                <span class="timeline-location">Upwork | Kathmandu, Nepal</span>
+                                <ul>
+                                    <li>Managed project and web strategic planning for the entire team</li>
+                                    <li>Designed layout and graphics to enhance website aesthetics</li>
+                                    <li>Developed responsive and user-friendly web interfaces</li>
+                                    <li>Collaborated with designers and developers to optimize functionality</li>
+                                    <li>Implemented SEO strategies to improve search engine rankings</li>
+                                    <li>Conducted website testing and debugging</li>
+                                    <li>Ensured cross-browser compatibility and mobile responsiveness</li>
+                                    <li>Optimized website speed and performance</li>
+                                </ul>
+                            </div>
+
+                            <div class="timeline-item">
+                                <h4>GRAPHIC DESIGNER</h4>
+                                <span class="timeline-date">2023 - Present</span>
+                                <span class="timeline-location">Upwork | Kathmandu, Nepal</span>
+                                <ul>
+                                    <li>Created design packages to drive on-brand initiatives</li>
+                                    <li>Used Adobe InDesign for layouts according to briefs</li>
+                                    <li>Designed new visual elements focusing on concept and messaging</li>
+                                    <li>Developed marketing materials aligned with brand identity</li>
+                                    <li>Collaborated with teams for consistent branding</li>
+                                    <li>Produced engaging social media visuals</li>
+                                    <li>Used Photoshop and Illustrator for high-quality designs</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="container">
+                <!-- TITLE -->
+                <div class="section-title">
+                    <h2>Services</h2>
+                    <p>
+                        Comprehensive digital solutions tailored to your business needs, from development to design and
+                        beyond.
+                    </p>
+                </div>
+
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Website Development</h3>
+                        <p>Develop a fully functional and responsive website using modern technologies and best
+                            practices.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Software Development</h3>
+                        <p>Build scalable and efficient software solutions tailored to your business requirements.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3>Cloud Computing</h3>
+                        <p>Design and deploy secure cloud solutions using AWS, Azure, and Google Cloud.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>DevOps</h3>
+                        <p>Implement CI/CD pipelines, automation, and monitoring for smooth deployments.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>Create clean, modern, and user-centric interfaces using Figma and design systems.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Graphics Design</h3>
+                        <p>Design visually appealing graphics for digital and print media.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <!-- TITLE -->
+                <div class="section-title">
+                    <h2>Projects</h2>
+                    <p>
+                        Explore my portfolio of web development projects. Each project showcases my skills in creating
+                        responsive, user-friendly, and visually appealing websites and applications.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+                   
+<!-- RideXpress Project -->
+<div class="project-card">
+    <div class="project-image">
+        <img src="Images/image.png"
+            alt="RideXpress - Ride Booking Website" loading="lazy">
+        <div class="project-overlay">
+            <span class="project-category">Web Development</span>
+        </div>
+    </div>
+
+    <div class="project-content">
+        <h3>RideXpress</h3>
+        <p class="project-description">
+            A modern ride booking platform that provides reliable transportation services with clean
+            vehicles and exceptional customer service.
+        </p>
+
+        <div class="project-features">
+            <h4>Key Features:</h4>
+            <ul class="features-list">
+                <li><i class="fas fa-check"></i> On-demand ride booking available 24/7</li>
+                <li><i class="fas fa-check"></i> Scheduled rides for airport transfers & events</li>
+                <li><i class="fas fa-check"></i> Shared ride options to save costs</li>
+                <li><i class="fas fa-check"></i> Easy-to-use booking platform</li>
+                <li><i class="fas fa-check"></i> Special offers and promotions</li>
+            </ul>
+        </div>
+
+        <div class="project-tech">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>    
+            <span class="tech-tag">Bootstrap</span>
+            <span class="tech-tag">Responsive Design</span>
+        </div>
+
+        <div class="project-links">
+            <!-- Replace with your actual deployed website URL -->
+            <a href="YOUR_RIDEXPRESS_LIVE_DEMO_URL"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-btn">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+
+            <!-- Replace with your actual GitHub repository URL -->
+            <a href="https://github.com/nikeshbhattarai66-boop/RideXpress.git"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-btn outline">
+                <i class="fab fa-github"></i> View Code
+            </a>
+        </div>
+    </div>
+</div>
+
+
+<!-- Celebrity DeepFake Video Detection System -->
+<div class="project-card">
+    <div class="project-image">
+      <img src="images/Coverphoto.jpeg">
+            alt="Celebrity DeepFake Video Detection System" loading="lazy">
+        <div class="project-overlay">
+            <span class="project-category">AI / Machine Learning</span>
+        </div>
+    </div>
+    <div class="project-content">
+        <h3>Celebrity DeepFake Video Detection System</h3>
+        <p class="project-description">
+            An AI-powered system designed to detect manipulated celebrity videos using machine learning techniques and analyze whether video content is real or fake.
+        </p>
+
+        <div class="project-features">
+            <h4>Key Features:</h4>
+            <ul class="features-list">
+                <li><i class="fas fa-check"></i> Real and fake video classification</li>
+                <li><i class="fas fa-check"></i> Celebrity face detection and analysis</li>
+                <li><i class="fas fa-check"></i> AI-based deepfake detection</li>
+                <li><i class="fas fa-check"></i> Video upload and analysis</li>
+                <li><i class="fas fa-check"></i> Detection result visualization</li>
+            </ul>
+        </div>
+
+        <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Machine Learning</span>
+            <span class="tech-tag">OpenCV</span>
+            <span class="tech-tag">TensorFlow</span>
+            <span class="tech-tag">Flask</span>
+        </div>
+
+        <div class="project-links">
+            <a href="#" class="project-btn">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+            <a href="https://github.com/nikeshbhattarai66-boop/celebrity-deepfake-detection.git" target="_blank" rel="noopener noreferrer" class="project-btn outline">
+                <i class="fab fa-github"></i> View Code
+            </a>
+        </div>
+    </div>
+    
+</div>
+
+
+                   
+<!-- CineTalk - Movie Review Platform -->
+<div class="project-card">
+    <div class="project-image">
+        <img src="Images/CineTalk_ Your Movie Companion.png"
+            alt="CineTalk Movie Review Platform" loading="lazy">
+        <div class="project-overlay">
+            <span class="project-category">Web Development</span>
+        </div>
+    </div>
+    <div class="project-content">
+        <h3>CineTalk - Movie Review Platform</h3>
+        <p class="project-description">
+            A movie review platform that allows users to explore movies, share their opinions, rate films, and discover movies through reviews and recommendations.
+        </p>
+
+        <div class="project-features">
+            <h4>Key Features:</h4>
+            <ul class="features-list">
+                <li><i class="fas fa-check"></i> Browse and explore movies</li>
+                <li><i class="fas fa-check"></i> User registration and authentication</li>
+                <li><i class="fas fa-check"></i> Submit movie reviews and ratings</li>
+                <li><i class="fas fa-check"></i> Search and filter movies</li>
+                <li><i class="fas fa-check"></i> Read and share movie opinions</li>
+            </ul>
+        </div>
+
+        <div class="project-tech">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">PHP</span>
+            <span class="tech-tag">MySQL</span>
+        </div>
+
+        <div class="project-links">
+            <a href="#" class="project-btn">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+            <a href="https://github.com/nikeshbhattarai66-boop/cinetalk.git" target="_blank" rel="noopener noreferrer" class="project-btn outline">
+                <i class="fab fa-github"></i> View Code
+            </a>
+        </div>
+    </div>
+</div>
+</div>
+</section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-title">
+                    <h2>Contact</h2>
+                    <span></span>
+                    <p>If you have any project in your mind.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- LEFT -->
+                    <div class="contact-info">
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Koteshwor, Kathmandu, Nepal</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p><a href="tel:+9779825900900">+977 9825900900</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p><a href="mailto:nikeshbhattarai66@gmail.com">nikeshbhattarai66@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <!-- LIVE MAP - Koteshwor, Kathmandu -->
+                        <div class="map">
+                            <iframe
+                                src="https://maps.google.com/maps?q=Koteshwor%2C%20Kathmandu%2C%20Nepal&z=15&output=embed"
+                                allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                title="Map of Koteshwor, Kathmandu">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT -->
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-grid">
+                            <div>
+                                <label for="cName">Your Name</label>
+                                <input type="text" id="cName" name="name" placeholder="Full Name" autocomplete="name" required>
+                            </div>
+
+                            <div>
+                                <label for="cEmail">Your Email</label>
+                                <input type="email" id="cEmail" name="email" placeholder="example@gmail.com" autocomplete="email" required>
+                            </div>
+
+                            <div class="full-width">
+                                <label for="cSubject">Subject</label>
+                                <input type="text" id="cSubject" name="subject" placeholder="Project Inquiry">
+                            </div>
+
+                            <div class="full-width">
+                                <label for="cMessage">Message</label>
+                                <textarea id="cMessage" name="message" placeholder="Your message here..." required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="submit-btn">
+                            <button type="submit" class="btn btn-primary">Send via WhatsApp <i class="fab fa-whatsapp"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Single Blog Post Page (content is loaded from js/main.js) -->
+    <main class="blog-page" id="blogPage">
+        <div class="container">
+            <a href="#blog" class="back-to-home">
+                <i class="fas fa-arrow-left"></i> Back to All Blogs
+            </a>
+
+            <div class="blog-header">
+                <h1 id="blogTitle"></h1>
+                <div class="blog-meta">
+                    <span><i class="fas fa-calendar"></i> <span id="blogDate"></span></span>
+                    <span><i class="fas fa-user"></i> <span id="blogAuthor"></span></span>
+                    <span><i class="fas fa-clock"></i> <span id="blogReadTime"></span></span>
+                    <span><i class="fas fa-tag"></i> <span id="blogCategory"></span></span>
+                </div>
+            </div>
+
+            <div class="blog-content-wrapper">
+                <div class="blog-article">
+                    <div class="blog-image-large">
+                        <img id="blogImage" src="" alt="">
+                    </div>
+
+                    <div id="blogContent"></div>
+
+                    <div class="blog-author">
+                        <div class="author-avatar">NB</div>
+                        <div class="author-info">
+                            <h4>Nikesh Bhattarai</h4>
+                            <p>UI/UX Designer & Web Developer passionate about productivity, technology, and personal
+                                growth. Sharing insights from my journey in the digital world.</p>
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/nikesh-bhattarai-4a95642b5" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/nikeshbhattarai66-boop" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="https://www.instagram.com/notnikesh_" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.facebook.com/share/19YXoy1utt/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="blog-navigation">
+                        <a href="#blog" class="nav-btn prev-blog" id="prevBlog">
+                            <i class="fas fa-arrow-left"></i> Previous Post
+                        </a>
+                        <a href="#blog" class="nav-btn next-blog" id="nextBlog">
+                            Next Post <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="blog-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>About the Author</h3>
+                        <p>Nikesh is a passionate developer and designer with expertise in creating digital experiences
+                            that blend functionality with aesthetics.</p>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Recent Posts</h3>
+                        <ul class="recent-posts">
+                            <li class="recent-post-item" data-blog-id="2">
+                                <a href="#blog/2">
+                                <div class="recent-post-image">
+                                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                        alt="Mindset" loading="lazy">
+                                </div>
+                                <div class="recent-post-content">
+                                    <h4>The Power of Your Thoughts</h4>
+                                    <span class="recent-post-date">23rd Jan 2025</span>
+                                </div>
+                                </a>
+                            </li>
+                            <li class="recent-post-item" data-blog-id="3">
+                                <a href="#blog/3">
+                                <div class="recent-post-image">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                        alt="Motivation" loading="lazy">
+                                </div>
+                                <div class="recent-post-content">
+                                    <h4>Never Give Up on Yourself</h4>
+                                    <span class="recent-post-date">20th Jan 2025</span>
+                                </div>
+                                </a>
+                            </li>
+                            <li class="recent-post-item" data-blog-id="4">
+                                <a href="#blog/4">
+                                <div class="recent-post-image">
+                                    <img src="assets/images/xampp.jpg" alt="XAMPP" loading="lazy">
+                                </div>
+                                <div class="recent-post-content">
+                                    <h4>Fix XAMPP MySQL Shutdown</h4>
+                                    <span class="recent-post-date">20th Jan 2025</span>
+                                </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Categories</h3>
+                        <div class="tags">
+                            <span class="tag">Productivity</span>
+                            <span class="tag">Technology</span>
+                            <span class="tag">Personal Growth</span>
+                            <span class="tag">Web Development</span>
+                            <span class="tag">Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- More Blogs Page -->
+    <main class="more-blogs-page" id="moreBlogsPage">
+        <div class="container">
+            <a href="#home" class="back-to-home">
+                <i class="fas fa-arrow-left"></i> Back to Portfolio
+            </a>
+
+            <div class="more-blogs-header">
+                <h1>All Blog Posts</h1>
+                <p>Explore my thoughts, tutorials, and insights on technology, design, productivity, and personal
+                    growth.</p>
+            </div>
+
+            <div class="all-blogs-grid">
+                <a class="blog-card" href="#blog/1" data-blog-id="1">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                            alt="Productivity & Digital Detox" loading="lazy">
+                        <div class="blog-image-overlay">
+                            <span class="blog-category">Productivity</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Escape the Screen, Own your Life</h3>
+                        <div class="blog-meta">20th Jan 2025 • Nikesh Bhattarai</div>
+                        <p>Do you keep procrastinating on important tasks and scrolling endlessly on social media?</p>
+                    </div>
+                </a>
+
+                <a class="blog-card" href="#blog/2" data-blog-id="2">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                            alt="Mindset & Personal Growth" loading="lazy">
+                        <div class="blog-image-overlay">
+                            <span class="blog-category">Personal Growth</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>The Power of Your Thoughts</h3>
+                        <div class="blog-meta">23rd Jan 2025 • Nikesh Bhattarai</div>
+                        <p>Your thoughts shape your reality more than you imagine. Learn how mindset matters.</p>
+                    </div>
+                </a>
+
+                <a class="blog-card" href="#blog/3" data-blog-id="3">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                            alt="Motivation & Persistence" loading="lazy">
+                        <div class="blog-image-overlay">
+                            <span class="blog-category">Motivation</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Never Give Up on Yourself</h3>
+                        <div class="blog-meta">20th Jan 2025 • Nikesh Bhattarai</div>
+                        <p>Motivation fades, discipline stays. Learn how to stay consistent in life.</p>
+                    </div>
+                </a>
+
+                <a class="blog-card" href="#blog/4" data-blog-id="4">
+                    <div class="blog-image">
+                        <img src="assets/images/xampp.jpg" alt="XAMPP &amp; Development" loading="lazy">
+                        <div class="blog-image-overlay">
+                            <span class="blog-category">Technology</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Fix XAMPP MySQL Shutdown</h3>
+                        <div class="blog-meta">20th Jan 2025 • Nikesh Bhattarai</div>
+                        <p>Facing MySQL shutdown unexpectedly? Here's how to fix it step-by-step.</p>
+                    </div>
+                </a>
+
+                <a class="blog-card" href="#blog/5" data-blog-id="5">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                            alt="Android Development" loading="lazy">
+                        <div class="blog-image-overlay">
+                            <span class="blog-category">Development</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Open Android Emulator</h3>
+                        <div class="blog-meta">21st Jan 2025 • Nikesh Bhattarai</div>
+                        <p>Learn how to properly launch Android Emulator in Android Studio.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="coming-soon-section">
+                <div class="coming-soon-icon">
+                    <i class="fas fa-hourglass-half"></i>
+                </div>
+                <h2>More Blogs Coming Soon!</h2>
+                <p>I'm currently working on new content about web development, UI/UX design, productivity hacks, and
+                    technology trends. Stay tuned for more insightful articles!</p>
+
+                <div class="subscribe-form">
+                    <p><strong>Want to be notified when new blogs are published?</strong></p>
+                    <form class="subscribe-input" id="subscribeForm" novalidate>
+                        <input type="email" name="email" placeholder="Enter your email address" aria-label="Email address" autocomplete="email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3 class="footer-logo">Nikportfolio</h3>
+                    <p class="footer-description">
+                        A passionate UI/UX designer and web developer creating digital experiences that blend aesthetics
+                        with functionality. Let's build something amazing together!
+                    </p>
+                </div>
+
+                <div class="footer-links-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home" class="footer-portfolio-link">Home</a></li>
+                        <li><a href="#about" class="footer-portfolio-link">About</a></li>
+                        <li><a href="#skills" class="footer-portfolio-link">Skills</a></li>
+                        <li><a href="#resume" class="footer-portfolio-link">Resume</a></li>
+                        <li><a href="#services" class="footer-portfolio-link">Services</a></li>
+                        <li><a href="#projects" class="footer-portfolio-link">Projects</a></li>
+                        <li><a href="#blog" class="footer-portfolio-link">Blog</a></li>
+                        <li><a href="#contact" class="footer-portfolio-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <div class="footer-contact-list">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Koteshwor, Kathmandu, Nepal</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+9779825900900">+977 9825900900</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:nikeshbhattarai66@gmail.com">nikeshbhattarai66@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Fri: 9:00 AM - 6:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; <span id="currentYear">2026</span> <strong>Nikesh Bhattarai</strong>. All Rights Reserved.
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/nikesh-bhattarai-4a95642b5" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/nikeshbhattarai66-boop" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/notnikesh_" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/19YXoy1utt/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
